@@ -4,7 +4,7 @@
 Here you'll find detailed information about the GeneCalc project, including its purpose, features, usage, and development roadmap.
 
 Table of Contents
-1. [Introduction](#introduction)
+1. [Introduction](/introduction)
 2. [Features](#features)
 3. [Usage](#usage)
 4. [Technical Details](#technical-details)
