@@ -1,0 +1,5 @@
+- Molecular Weight Calculation: Calculates the molecular weight of DNA, RNA, or protein sequences.
+- Codon Usage Analysis: Determines the frequency of each codon in a DNA sequence for gene optimization.
+- Interactive UI: Aesthetic design with interactive buttons and smooth animations.
+- Responsive Design: Optimized for various screen sizes.
+- Utility Functions: Includes options to copy results to clipboard and reset input fields.
