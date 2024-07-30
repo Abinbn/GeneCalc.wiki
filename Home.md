@@ -5,10 +5,10 @@ Here you'll find detailed information about the GeneCalc project, including its 
 
 Table of Contents
 1. [Introduction](/Abinbn/GeneCalc/wiki/Introduction)
-2. [Features](#features)
-3. [Usage](#usage)
-4. [Technical Details](#technical-details)
-5. [Development Roadmap](#development-roadmap)
-6. [Contributing](#contributing)
-7. [License](#license)
-8. [Contact](#contact)
+2. [Features](/Abinbn/GeneCalc/wiki/Features)
+3. [Usage](/Abinbn/GeneCalc/wiki/Usage)
+4. [Technical Details](/Abinbn/GeneCalc/wiki/Technical-details)
+5. [Development Roadmap](/Abinbn/GeneCalc/wiki/Development-roadmap)
+6. [Contributing](/Abinbn/GeneCalc/wiki/Contributing)
+7. [License](/Abinbn/GeneCalc/wiki/License)
+8. [Contact](/Abinbn/GeneCalc/wiki/Contact)
